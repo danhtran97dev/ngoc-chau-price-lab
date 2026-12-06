@@ -1,0 +1,24 @@
+{
+  "name": "ngoc-chau-price-lab",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.11.1 <25"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-router-dom": "7.9.5"
+  },
+  "devDependencies": {
+    "vite": "7.2.2",
+    "@vitejs/plugin-react": "5.1.1"
+  }
+}

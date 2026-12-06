@@ -1,0 +1,123 @@
+.sku-modal {
+  width: min(1200px, 100%);
+  height: min(850px, calc(100dvh - 30px));
+  max-height: calc(100dvh - 30px);
+  transition: width 0.16s ease;
+}
+.sku-modal.price-collapsed {
+  width: min(760px, 100%);
+}
+.sku-modal .modal-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sku-modal .modal-header h2 {
+  flex: 1;
+  min-width: 0;
+}
+.sku-modal .modal-body {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+  display: flex;
+}
+.sku-modal #skuModalForm {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+}
+.sku-modal-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(320px, 1fr);
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+.sku-modal.price-collapsed .sku-modal-layout {
+  grid-template-columns: minmax(0, 1fr);
+}
+.sku-modal .modal-footer {
+  flex-shrink: 0;
+  display: block;
+  padding: 10px 16px;
+}
+.sku-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.sku-save-error {
+  border: 1px solid #e7b7c0;
+  background: #fff0f1;
+  color: var(--red);
+  padding: 9px 12px;
+  margin-bottom: 8px;
+  border-radius: 7px;
+  overflow-wrap: anywhere;
+}
+.sku-modal-layout .grid2 {
+  gap: 8px 13px;
+}
+.sku-modal-layout .field {
+  margin-bottom: 6px;
+}
+.sku-modal-layout .divider {
+  margin: 13px 0;
+}
+.sku-modal-layout .banner {
+  margin-bottom: 14px;
+}
+.sku-modal-layout .price-toggle {
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .sku-modal {
+    height: calc(100dvh - 16px);
+    max-height: calc(100dvh - 16px);
+    width: 100%;
+  }
+  .sku-modal .modal-body {
+    position: relative;
+  }
+  .sku-modal-layout {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+  .sku-modal .modal-header h2 {
+    font-size: 16px;
+  }
+  .sku-modal .modal-header {
+    gap: 6px;
+    padding: 12px;
+  }
+  .sku-modal .price-toggle {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+  .sku-modal-layout .grid2 {
+    grid-template-columns: 1fr;
+  }
+  .sku-modal .modal-footer {
+    padding: 9px 12px;
+  }
+}
+.sku-modal {
+  width: min(1280px, 100%);
+}
+.sku-modal-layout {
+  grid-template-columns: minmax(0, 1.17fr) minmax(340px, 1fr);
+}
+@media (max-width: 760px) {
+  .sku-modal {
+    width: 100%;
+  }
+  .sku-modal-layout {
+    display: block;
+  }
+}

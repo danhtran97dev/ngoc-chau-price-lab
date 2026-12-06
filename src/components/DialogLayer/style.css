@@ -1,0 +1,7 @@
+.toast {
+  z-index: 10000;
+}
+#notifications,
+.toast {
+  pointer-events: none;
+}

@@ -1,0 +1,13 @@
+.list-sale-old {
+  white-space: nowrap;
+  color: #6b7280;
+  font-weight: 500;
+}
+.sale-origin {
+  display: block;
+  max-width: 140px;
+  white-space: normal;
+  line-height: 1.35;
+  margin-top: 3px;
+  font-size: 11px;
+}

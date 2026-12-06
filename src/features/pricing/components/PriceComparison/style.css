@@ -1,0 +1,111 @@
+.price-compare {
+  border: 1px solid #b98b9a;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+  color: var(--ink);
+}
+.price-compare-heading {
+  padding: 9px 12px 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.price-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 10px 12px;
+}
+.price-compare-card {
+  padding: 8px 10px;
+  background: #f7f5f6;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  min-width: 0;
+}
+.price-compare-card.new {
+  background: var(--wine);
+  color: #fff;
+  border-color: var(--wine);
+}
+.price-compare-card small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+.price-compare-card.new small {
+  color: #f0dce3;
+}
+.price-compare-card strong {
+  display: block;
+  font-size: 20px;
+  letter-spacing: -0.4px;
+  line-height: 1.4;
+  margin-top: 3px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.price-compare-delta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding: 8px 12px;
+  font-size: 12px;
+}
+.price-compare-delta strong {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.price-compare-delta.up strong {
+  color: #15803d;
+}
+.price-compare-delta.down strong {
+  color: #b91c1c;
+}
+.price-compare-note {
+  display: block;
+  color: var(--muted);
+  padding: 0 12px 9px;
+  font-size: 11px;
+}
+.sku-modal-layout .price-compare {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  box-shadow: 0 -4px 12px #ffffffb0;
+}
+@media (max-width: 760px) {
+  .sku-modal-layout .price-compare {
+    position: static;
+  }
+  .price-compare-card strong {
+    font-size: 18px;
+  }
+}
+
+.price-steps-scroll {
+  display: grid;
+  gap: 10px;
+  min-height: 0;
+}
+.sku-modal-layout .price-compare {
+  position: static;
+  box-shadow: none;
+}
+.sku-modal-layout .price-compare-card strong {
+  font-size: 20px;
+}
+@media (min-width: 761px) and (min-height: 580px) {
+  .sku-modal-layout .price-steps-scroll {
+    overflow: auto;
+    flex: 1;
+    padding-right: 4px;
+    align-content: start;
+  }
+  .sku-modal-layout .price-compare {
+    flex-shrink: 0;
+  }
+}

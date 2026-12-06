@@ -1,0 +1,127 @@
+.sku-modal-layout .sku-input-pane {
+  padding: 18px 22px;
+  overflow: auto;
+  min-width: 0;
+  overscroll-behavior: contain;
+}
+.sku-modal-layout .sku-price-pane {
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-left: 1px solid var(--line);
+  background: #faf7f9;
+  padding: 0 16px 16px;
+}
+.sku-price-heading {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #faf7f9;
+  padding: 16px 0 10px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sku-price-heading strong {
+  font-size: 15px;
+}
+.sku-modal-layout .form-preview {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+.sku-modal-layout .form-preview .lines > div {
+  align-items: flex-start;
+  gap: 9px;
+}
+.sku-modal-layout .form-preview .lines > div strong {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.sku-modal-layout .form-preview .total {
+  font-size: 23px;
+}
+.sku-modal-layout .form-preview .row {
+  align-items: baseline;
+  gap: 8px;
+}
+.sku-modal.price-collapsed .sku-price-pane {
+  display: none;
+}
+.sku-input-pane h3 {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+.sku-fields:not(.sku-modal-layout) .sku-price-pane {
+  margin-top: 15px;
+}
+.sku-fields:not(.sku-modal-layout) .sku-price-pane h3 {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+@media (max-width: 760px) {
+  .sku-modal-layout .sku-input-pane {
+    height: 100%;
+    padding: 14px;
+  }
+  .sku-modal-layout .sku-price-pane {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    height: 100%;
+    border: 0;
+    padding: 0 14px 16px;
+  }
+  .sku-modal-layout .sku-price-heading {
+    padding-top: 12px;
+  }
+}
+.sku-qty {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.sku-qty input {
+  flex: 1;
+  text-align: center;
+}
+.sku-qty button {
+  min-width: 34px;
+  min-height: 39px;
+}
+.sku-modal-layout .sku-price-heading {
+  margin-bottom: 8px;
+}
+.sku-modal-layout .sku-price-pane {
+  padding-bottom: 12px;
+}
+.sku-input-pane [data-purchase-hint] {
+  display: block;
+  margin: 5px 0;
+}
+.sku-input-pane [data-group-warning] .notice {
+  font-size: 12px;
+  padding: 8px 10px;
+}
+@media (min-width: 761px) and (min-height: 580px) {
+  .sku-modal-layout .sku-price-pane:has(.compare-flow) {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .sku-modal-layout .sku-price-pane:has(.compare-flow) .sku-price-heading {
+    flex-shrink: 0;
+    position: static;
+  }
+  .sku-modal-layout .form-preview:has(.compare-flow),
+  .sku-modal-layout .price-break-content:has(.compare-flow),
+  .sku-modal-layout .compare-flow {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+}

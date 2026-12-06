@@ -1,0 +1,6 @@
+.sale-list-note {
+  font-size: 12px;
+  color: var(--muted, #6b7280);
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
